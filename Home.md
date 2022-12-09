@@ -1,0 +1,1 @@
+User story: Als student en docent wil ik (direct) kunnen zien wat het platform te bieden heeft
