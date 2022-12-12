@@ -7,4 +7,4 @@
 
 ## Navigeer door deze Repository heen.
 * 💻 [Code](https://github.com/kosterm14/look-and-feel-corporate-identity)
-* ❌ [Issues](https://github.com/kosterm14/look-and-feel-corporate-identity/issues)
+* ❌ [Issues](https://github.com/kosterm14/fix-the-flow-wireflow/issues)
