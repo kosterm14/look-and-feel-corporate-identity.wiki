@@ -1,5 +1,4 @@
 Ik moest van de opdrachtgever de home page veranderen zodat deze beter past bij de huisstijl en wat zij in gedachte had.
-De user story die bij het maken van de home page hoort is: Als student en docent wil ik (direct) kunnen zien wat het platform te bieden heeft
 
 Hieronder is de oude home page te zien. Ik had hier niet genoeg rekening gehouden met de kleuren die in de styleguide te vinden zijn. Ik koos ervoor om alles in tinten van een kleur te doen in plaats van meerdere kleuren te gebruiken zoals bedoelt. Ook was de visuele hiërarchie niet goed, er was niet duidelijk waar je naar moest kijken.
 
