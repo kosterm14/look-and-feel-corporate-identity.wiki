@@ -1,9 +1,9 @@
 ## Navigeer door deze wiki heen.
 * 👁 [Analyse](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/1.-%F0%9F%91%81Analyse)
-* 📝 [Ontwerp](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/2.-%F0%9F%93%9D-Ontwerp)
-* 🛠 [Bouwen](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/3.-%F0%9F%9B%A0-Bouwen)
-* 📲 [Integreren](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/4.-%F0%9F%93%B2-Integreren)
-* 💻 [Testen](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/5.-%F0%9F%92%BB-Testen)
+* 📝 [Ontwerp](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/2.-%F0%9F%93%9DOntwerp)
+* 🛠 [Bouwen](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/3.-%F0%9F%9B%A0Bouwen)
+* 📲 [Integreren](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/4.-%F0%9F%93%B2Integreren)
+* 💻 [Testen](https://github.com/kosterm14/look-and-feel-corporate-identity/wiki/5.-%F0%9F%92%BBTesten)
 
 ## Navigeer door deze Repository heen.
 * 💻 [Code](https://github.com/kosterm14/look-and-feel-corporate-identity)
